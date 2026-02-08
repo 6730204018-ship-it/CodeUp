@@ -1,0 +1,171 @@
+.builderContainer {
+    display: grid;
+    grid-template-columns: 240px minmax(0, 1fr);
+    gap: 16px;
+    height: calc(100vh - 200px);
+    min-height: 500px;
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    overflow: hidden;
+    background: #111;
+    max-width: 100%;
+}
+
+/* Sidebar Palette */
+.palette {
+    background: #1a1a1a;
+    padding: 20px;
+    border-right: 1px solid var(--border);
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    overflow-y: auto;
+}
+
+.paletteTitle {
+    font-size: 1rem;
+    font-weight: bold;
+    color: #fff;
+    margin-bottom: 10px;
+}
+
+.draggableItem {
+    background: #2a2a2a;
+    border: 1px solid #333;
+    padding: 12px;
+    border-radius: 6px;
+    cursor: grab;
+    color: #ccc;
+    font-size: 0.9rem;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    transition: all 0.2s;
+}
+
+.draggableItem:hover {
+    background: #333;
+    color: #fff;
+    border-color: #555;
+    transform: translateY(-2px);
+}
+
+/* Canvas */
+.canvas {
+    background: #000;
+    padding: 20px;
+    overflow-y: auto;
+    overflow-x: auto;
+    /* Enable horizontal scrolling */
+    display: flex;
+    flex-direction: column;
+    gap: 0;
+    min-height: 100%;
+}
+
+.emptyState {
+    border: 2px dashed #333;
+    border-radius: 8px;
+    height: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #555;
+    flex-direction: column;
+    gap: 10px;
+}
+
+/* Canvas Items */
+.sortableItem {
+    position: relative;
+    background: #fff;
+    /* Simulated rendering */
+    color: #000;
+    border: 1px dashed transparent;
+    transition: all 0.2s;
+}
+
+.sortableItem:hover {
+    border-color: #3b82f6;
+}
+
+.itemControls {
+    position: absolute;
+    top: 5px;
+    right: 5px;
+    display: none;
+    gap: 5px;
+    z-index: 10;
+}
+
+.sortableItem:hover .itemControls {
+    display: flex;
+}
+
+.controlBtn {
+    background: #ef4444;
+    color: white;
+    border: none;
+    border-radius: 4px;
+    width: 24px;
+    height: 24px;
+    cursor: pointer;
+    font-size: 12px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+/* Preview Styles for Rendered Components within Canvas */
+.previewHeader {
+    background: #333;
+    color: white;
+    padding: 20px;
+    text-align: center;
+}
+
+.previewHero {
+    background: #f4f4f5;
+    padding: 60px 20px;
+    text-align: center;
+    color: #333;
+}
+
+.previewGrid2 {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 20px;
+    padding: 20px;
+}
+
+.previewGrid3 {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    gap: 20px;
+    padding: 20px;
+}
+
+.previewBox {
+    background: #eee;
+    padding: 20px;
+    border-radius: 4px;
+    text-align: center;
+    color: #555;
+    border: 1px solid #ddd;
+}
+
+.previewFooter {
+    background: #111;
+    color: #fff;
+    padding: 30px;
+    text-align: center;
+}
+
+.previewNav {
+    display: flex;
+    justify-content: space-between;
+    padding: 15px 20px;
+    background: white;
+    border-bottom: 1px solid #ddd;
+    color: #333;
+}
